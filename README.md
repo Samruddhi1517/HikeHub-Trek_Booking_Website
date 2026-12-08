@@ -297,14 +297,6 @@ http://localhost/hikehub/list.php
 
 ---
 
-## 🌐 Live Demo
-
-```text
-hikehub.infinityfreeapp.com
-```
-
----
-
 ## 🚧 Future Improvements
 
 - 💳 Payment gateway integration
